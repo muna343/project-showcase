@@ -1,0 +1,289 @@
+/* Main application container */
+
+.app-container {
+  width: 90%;
+  max-width: 900px;
+  min-height: 90vh;
+  margin: 40px auto;
+  background-color: #ffffff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Header */
+
+.app-header {
+  text-align: center;
+  padding: 25px 15px;
+  border-bottom: 1px solid #222222;
+}
+
+.app-header h1 {
+  font-size: 32px;
+  margin: 0;
+  color: #222222;
+}
+
+/* Main content */
+
+.main-content {
+  padding: 5px 40px 40px;
+}
+
+/* Add project section */
+
+.add-project-section {
+  margin: 30px 0;
+  padding: 25px;
+  border: 1px solid #222222;
+  border-radius: 8px;
+  background-color: #f8f8f8;
+}
+
+.add-project-section h2 {
+  font-size: 28px;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+/* Form */
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+
+.form-group label {
+  font-size: 20px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #222222;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: inherit;
+  outline: none;
+}
+
+.form-group input {
+  height: 45px;
+}
+
+.form-group textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border: 2px solid #555555;
+}
+
+/* Add button */
+
+.add-project-section button {
+  padding: 10px 35px;
+  border: 1px solid #222222;
+  border-radius: 8px;
+  background-color: #ffffff;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.add-project-section button:hover {
+  background-color: #222222;
+  color: #ffffff;
+}
+
+/* Projects section */
+
+.projects-section {
+  margin-top: 30px;
+  border: 1px solid #222222;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Search bar */
+
+.search-container {
+  padding: 15px;
+  border-bottom: 1px solid #222222;
+}
+
+.search-container input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #222222;
+  border-radius: 8px;
+  font-size: 18px;
+  outline: none;
+}
+
+.search-container input:focus {
+  border: 2px solid #555555;
+}
+
+/* Project list */
+
+.project-list {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 25px;
+}
+
+/* Individual project card */
+
+.project-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 12px 0;
+}
+
+/* Project image placeholder */
+
+.project-image {
+  width: 88px;
+  height: 88px;
+  min-width: 88px;
+  border: 1px solid #222222;
+  border-radius: 8px;
+  background-color: #f8f8f8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.project-image span::before,
+.project-image span::after {
+  content: "";
+  position: absolute;
+  width: 55px;
+  height: 1px;
+  background-color: #222222;
+  top: 50%;
+  left: 50%;
+}
+
+.project-image span::before {
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.project-image span::after {
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+/* Project details */
+
+.project-details {
+  flex: 1;
+}
+
+.project-details h3 {
+  font-size: 25px;
+  margin: 0 0 10px;
+  color: #222222;
+}
+
+.project-details p {
+  font-size: 18px;
+  margin: 0;
+  line-height: 1.5;
+  color: #333333;
+}
+
+/* Empty search results */
+
+.empty-message {
+  text-align: center;
+  padding: 35px 15px;
+  color: #666666;
+  font-size: 18px;
+}
+
+/* Responsive design */
+
+@media (max-width: 768px) {
+  .app-container {
+    width: 95%;
+    margin: 20px auto;
+  }
+
+  .main-content {
+    padding: 5px 20px 30px;
+  }
+
+  .app-header h1 {
+    font-size: 26px;
+  }
+
+  .add-project-section {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-container {
+    width: 100%;
+    margin: 0;
+  }
+
+  .main-content {
+    padding: 5px 12px 20px;
+  }
+
+  .app-header {
+    padding: 22px 10px;
+  }
+
+  .app-header h1 {
+    font-size: 22px;
+  }
+
+  .add-project-section {
+    padding: 15px;
+    margin: 20px 0;
+  }
+
+  .add-project-section h2 {
+    font-size: 24px;
+  }
+
+  .form-group label {
+    font-size: 17px;
+  }
+
+  .project-list {
+    padding: 10px 12px;
+  }
+
+  .project-card {
+    gap: 12px;
+  }
+
+  .project-image {
+    width: 65px;
+    height: 65px;
+    min-width: 65px;
+  }
+
+  .project-image span::before,
+  .project-image span::after {
+    width: 40px;
+  }
+
+  .project-details h3 {
+    font-size: 19px;
+  }
+
+  .project-details p {
+    font-size: 14px;
+  }
+}
